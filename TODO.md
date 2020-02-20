@@ -1,13 +1,17 @@
 ### TODOs for website
 
-##### Research section
+##### overall
+redesign
+url hosting
+
+##### research section
 fill in details
 research project button - think what to fill in
 
 ##### experiences
 other activities button - internships, research, other activities, courses taken
 
-##### Portfolio
+##### portfolio
 thumbnails - general, if clicked, move to related photos.
 fill in one more square
 
