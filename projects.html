@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Research Projects — Gihyuk Ko</title>
+  <meta name="description" content="Selected research projects by Gihyuk Ko across Interpretable AI, Trustworthy AI, Physical AI, and AI-driven Security." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./assets/css/minimal-light.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <div class="avatar">
+        <a href="./index.html"><img src="./images/headshot.jpg" alt="Gihyuk Ko" /></a>
+      </div>
+
+      <h1>Gihyuk Ko</h1>
+      <div class="position">Research Director</div>
+      <div class="affiliation">
+        Physical AI Lab, <a href="https://nc-ai.com/en" target="_blank" rel="noopener">NC AI</a>
+      </div>
+      <div class="email">gihyuk.ko [at] gmail.com</div>
+
+      <div class="social-icons">
+        <a href="./resources/cv.pdf" title="CV" aria-label="Curriculum Vitae">
+          <i class="ai ai-cv"></i>
+        </a>
+        <a href="https://github.com/gihyukko" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/gihyukko/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="mailto:gihyuk.ko@gmail.com" title="Email" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Page navigation">
+        <a href="./index.html">&larr; Home</a>
+        <a href="#nc-ai">NC AI</a>
+        <a href="#ahnlab">AhnLab</a>
+        <a href="#kaist">KAIST</a>
+        <a href="#cmu">CMU</a>
+      </nav>
+    </header>
+
+    <section>
+      <a class="back-link" href="./index.html">&larr; Back to Home</a>
+      <h2 id="top" style="margin-top: 0;">Research Projects</h2>
+      <p class="page-lead">
+        An overview of selected research projects spanning
+        <span class="lead-tag cat-interp">Interpretable AI</span>,
+        <span class="lead-tag cat-trustworthy">Trustworthy AI</span>,
+        <span class="lead-tag cat-physical">Physical AI</span>, and
+        <span class="lead-tag cat-aisec">AI-driven Security</span>.
+      </p>
+
+      <h2 id="nc-ai" class="org-heading">
+        <span class="org-heading-main">
+          <span class="org-name">NC AI</span>
+          <span class="org-unit">Physical AI Lab</span>
+        </span>
+        <span class="org-period">2026 – present</span>
+      </h2>
+      <ul class="project-list">
+        <li>
+          <div class="project-meta">
+            <span class="project-cat cat-physical">Physical AI</span>
+            <span class="project-cat cat-trustworthy">Trustworthy AI</span>
+            <span class="project-cat cat-interp">Interpretable AI</span>
+            <span class="project-org">NC AI</span>
+          </div>
+          <div class="project-body">
+            <span class="project-title">Safe &amp; Interpretable Physics-Grounded Robot Foundation Models for Industry (PI)</span>
+            <p class="project-desc">
+              Developing safe, interpretable, physics-grounded Robot Foundation Models (RFMs) and
+              Vision-Language-Action (VLA) control policies for high-precision industrial
+              processes—including shipbuilding welding and semiconductor lead-frame stamping and
+              electroplating. Building on <em>VAETKI Vision 3B</em>, a compact 3B Vision-Language
+              Model on a Mistral backbone for robotic spatial reasoning and edge deployment, this
+              work advances model performance, Korean multimodal data quality, and post-training
+              safety alignment while training on field data and synthetic digital-twin trajectories
+              for real-time on-device inference.
+            </p>
+            <p class="project-funding">Supported by NIPA / MSIT (RS-2026-25621677, Development of Physical Intelligence Action Models and an Integrated Framework).</p>
+          </div>
+        </li>
+
+        <li>
+          <div class="project-meta">
+            <span class="project-cat cat-physical">Physical AI</span>
+            <span class="project-org">NC AI</span>
+          </div>
+          <div class="project-body">
+            <span class="project-title">Physical AI Data Pipeline: VLA Dataset Registry, Auditing &amp; Cross-Embodiment Retargeting</span>
+            <p class="project-desc">
+              Built an end-to-end Robot Foundation Model (RFM) and VLA data pipeline cataloging
+              377+ public and in-house datasets under a five-modality taxonomy—Embodied VL (129
+              datasets, 12.38M samples), Action-free Video (5,192 h), Human Motion (1,287 h),
+              Robot-free Demos (919 h), and Robot Trajectories (186 public datasets, 18,260 h /
+              55.4 TB spanning 41 embodiments and 15 action formats). Paired the registry with an
+              interactive exploration dashboard, synchronized multi-camera, 3D, and trajectory
+              viewers, and dual-source metadata and video-to-label auditing that catches systemic
+              labeling errors in public benchmarks. Ongoing research advances AI-driven data
+              validation, robot-aware modality transition (retargeting human mocap and video
+              trajectories to humanoid joints), cross-embodiment/cross-simulator schema
+              unification, and synthetic trajectory curation.
+            </p>
+            <figure class="project-figure">
+              <a href="./images/projects/rfm-data-pipeline.png" target="_blank" rel="noopener">
+                <img src="./images/projects/rfm-data-pipeline.png" alt="End-to-end Physical AI data pipeline showing 5-modality VLA dataset registry, exploration and auditing dashboard, and four data-to-RFM research pillars" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>End-to-end Physical AI data pipeline: 5-modality VLA dataset registry (377+ datasets), unified exploration dashboard and video-to-label auditing, and four data-to-RFM research pillars.</figcaption>
+            </figure>
+          </div>
+        </li>
+
+        <li>
+          <div class="project-meta">
+            <span class="project-cat cat-physical">Physical AI</span>
+            <span class="project-cat cat-interp">Interpretable AI</span>
+            <span class="project-cat cat-trustworthy">Trustworthy AI</span>
+            <span class="project-org">NC AI</span>
+          </div>
+          <div class="project-body">
+            <span class="project-title">Fault Isolation &amp; Model Steering in Robot Foundation Models</span>
+            <p class="project-desc">
+              Formalizing incident-level fault isolation in the framework of actual causality and
+              establishing conditions for well-specified fault-isolation queries where standard
+              mechanistic interpretability misses backup-masked causes. Ongoing work evaluates the
+              framework on VLAs in simulation and explores white-box model steering to repair isolated
+              faults toward RFM safety-verification tools.
+            </p>
+            <p class="project-funding">Supported in part by NIPA / MSIT (RS-2026-25621677).</p>
+            <div class="pub-actions">
+              <a class="pub-btn pub-btn-paper" href="https://openreview.net/forum?id=vZ09M5LFZd" target="_blank" rel="noopener">Paper</a>
+              <a class="pub-btn pub-btn-arxiv" href="https://arxiv.org/abs/2611.00155" target="_blank" rel="noopener">arXiv</a>
+              <a class="pub-btn pub-btn-poster" href="https://spais-ws.org/assets/posters/vZ09M5LFZd.pdf" target="_blank" rel="noopener">Poster</a>
+              <a class="pub-btn pub-btn-venue" href="https://spais-ws.org/#papers" target="_blank" rel="noopener">Workshop</a>
+            </div>
+            <figure class="project-figure">
+              <a href="./images/projects/rfm-fault-isolation.png" target="_blank" rel="noopener">
+                <img src="./images/projects/rfm-fault-isolation.png" alt="Toy closed-loop robot incident comparing probing, visual attribution, patching, steering, and a well-specified actual-causality fault-isolation query" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>Closed-loop incident example illustrating why standard mechanistic interpretability methods yield conflicting verdicts under a backup mechanism, whereas a well-specified actual-causality query isolates the true fault.</figcaption>
+            </figure>
+          </div>
+        </li>
+      </ul>
+
+      <h2 id="ahnlab" class="org-heading">
+        <span class="org-heading-main">
+          <span class="org-name">AhnLab</span>
+          <span class="org-unit">AI Development Division</span>
+        </span>
+        <span class="org-period">2026</span>
+      </h2>
+      <ul class="project-list">
+        <li>
+          <div class="project-meta">
+            <span class="project-cat cat-trustworthy">Trustworthy AI</span>
+            <span class="project-cat cat-aisec">AI-driven Security</span>
+            <span class="project-org">AhnLab</span>
+          </div>
+          <div class="project-body">
+            <span class="project-title">Multimodal Safety Moderation for Cybersecurity AI Agents</span>
+            <p class="project-desc">
+              Architected a Vision-Language Model (VLM) safety layer for cybersecurity AI agents
+              processing text and image inputs to moderate harmful or policy-violating content and
+              detect adversarial threats such as prompt injection and jailbreak attempts. Built an
+              automated red-teaming pipeline driven by a code-generating adversarial prompt agent to
+              synthesize attack scenarios and iteratively harden the guard VLM.
+            </p>
+            <figure class="project-figure">
+              <a href="./images/projects/multimodal-safety-guard.png" target="_blank" rel="noopener">
+                <img src="./images/projects/multimodal-safety-guard.png" alt="Multimodal Safety Guard architecture wrapping a Cybersecurity AI Agent with autonomous red-teaming and code-agent adversarial prompt generation" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>Multimodal safety guard architecture and autonomous red-teaming augmentation for cybersecurity AI agents.</figcaption>
+            </figure>
+          </div>
+        </li>
+      </ul>
+
+      <h2 id="kaist" class="org-heading">
+        <span class="org-heading-main">
+          <span class="org-name">KAIST</span>
+          <span class="org-unit">Cyber Security Research Center</span>
+        </span>
+        <span class="org-period">2019 – 2026</span>
+      </h2>
+      <ul class="project-list">
+        <li>
+          <div class="project-meta">
+            <span class="project-cat cat-physical">Physical AI</span>
+            <span class="project-cat cat-trustworthy">Trustworthy AI</span>
+            <span class="project-org">KAIST</span>
+          </div>
+          <div class="project-body">
+            <span class="project-title">Security &amp; Safety Risks of AI-Powered Robots and Countermeasures (PI)</span>
+            <p class="project-desc">
+              Investigated emerging security and safety threats in autonomous AI-powered robots
+              deployed across homes, hospitals, and factories—from adversarial attacks on perception
+              models to unsafe behaviors from faulty decision-making—and designed practical
+              countermeasures.
+            </p>
+            <p class="project-funding">Supported by National Security Research Institute (NSR, 2025-054).</p>
+            <figure class="project-figure">
+              <a href="./images/projects/robot-safety-roadmap.png" target="_blank" rel="noopener">
+                <img src="./images/projects/robot-safety-roadmap.png" alt="Short-, mid-, and long-term roadmap for AI robotics security and safety across HW, SW, AI, and operational layers" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>Short-, mid-, and long-term roadmap for AI robotics security and safety across hardware, software, AI, and operational layers.</figcaption>
+            </figure>
+          </div>
+        </li>
+
+        <li>
+          <div class="project-meta">
+            <span class="project-cat cat-trustworthy">Trustworthy AI</span>
+            <span class="project-org">KAIST</span>
+          </div>
+          <div class="project-body">
+            <span class="project-title">Adversarial AI &amp; On-Device Disruption for Deepfake Prevention (PI)</span>
+            <p class="project-desc">
+              Developed proactive adversarial AI methodologies and an on-device Android application
+              that adds imperceptible protective perturbations to images, disrupting unauthorized
+              deepfake training and generation before synthetic media is created.
+            </p>
+            <p class="project-funding">Funded by Lavarwave Inc. and NTUM Inc.</p>
+            <figure class="project-figure">
+              <a href="./images/projects/deepfake-prevention.png" target="_blank" rel="noopener">
+                <img src="./images/projects/deepfake-prevention.png" alt="Deepfake attacker model and proactive defenses via inference-time disruption and training-time poisoning" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>Deepfake attacker model and proactive adversarial defenses via inference-time disruption and training-time poisoning.</figcaption>
+            </figure>
+          </div>
+        </li>
+
+        <li>
+          <div class="project-meta">
+            <span class="project-cat cat-trustworthy">Trustworthy AI</span>
+            <span class="project-cat cat-interp">Interpretable AI</span>
+            <span class="project-org">KAIST</span>
+          </div>
+          <div class="project-body">
+            <span class="project-title">Assessing, Explaining &amp; Mitigating Adversarial ML Vulnerabilities</span>
+            <p class="project-desc">
+              Used model explanations and neuron attributions to detect adversarial examples without
+              supervision, identify backdoor triggers, assess membership inference risk, and repair
+              or prune vulnerable neurons—building an end-to-end risk analysis and defense suite for
+              adversarial robustness in ML models.
+            </p>
+            <p class="project-funding">Supported by IITP / MSIT (2020-0-00153).</p>
+            <div class="pub-actions">
+              <a class="pub-btn pub-btn-arxiv" href="https://arxiv.org/abs/2107.10480" target="_blank" rel="noopener">arXiv</a>
+            </div>
+            <figure class="project-figure">
+              <a href="./images/projects/ml-pentest-xai.png" target="_blank" rel="noopener">
+                <img src="./images/projects/ml-pentest-xai.png" alt="AI Security Risk Analysis and Repair Tool integrating attack testing, XAI-based explanation, and defense" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>End-to-end AI security risk analysis and repair framework combining attack testing, XAI-based vulnerability analysis, and explanation-guided defense.</figcaption>
+            </figure>
+          </div>
+        </li>
+
+        <li>
+          <div class="project-meta">
+            <span class="project-cat cat-aisec">AI-driven Security</span>
+            <span class="project-org">KAIST</span>
+          </div>
+          <div class="project-body">
+            <span class="project-title">LLM-based Source Code Vulnerability Detection &amp; Repair</span>
+            <p class="project-desc">
+              Applied instruction-tuning and post-training to mid- and large-scale local code LLMs
+              (e.g., CodeLlama-13B/34B) to pinpoint subtle software vulnerabilities (CWE types) and
+              generate context-aware repair suggestions without exposing proprietary source code to
+              external cloud APIs.
+            </p>
+            <p class="project-funding">Funded by NTUM Inc. · MobiSec 2025 Outstanding Paper Award.</p>
+            <div class="pub-actions">
+              <a class="pub-btn pub-btn-arxiv" href="https://arxiv.org/abs/2512.20062" target="_blank" rel="noopener">arXiv</a>
+            </div>
+            <figure class="project-figure">
+              <a href="./images/projects/llm-vuln-repair.png" target="_blank" rel="noopener">
+                <img src="./images/projects/llm-vuln-repair.png" alt="LLM-based source code vulnerability detection, prompt and code diversification, and automated repair pipeline" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>LLM-based source code vulnerability identification, prompt/code diversification, and automated repair pipeline.</figcaption>
+            </figure>
+          </div>
+        </li>
+
+        <li>
+          <div class="project-meta">
+            <span class="project-cat cat-aisec">AI-driven Security</span>
+            <span class="project-org">KAIST</span>
+          </div>
+          <div class="project-body">
+            <span class="project-title">LLM-assisted Static Source Code Analysis &amp; Symbolic Execution (PI)</span>
+            <p class="project-desc">
+              Designed agentic workflows combining LLM reasoning with external static analysis tools
+              and symbolic execution engines (e.g., KLEE) to mitigate path explosion, lower
+              false-positive rates, and produce human-readable bug diagnoses.
+            </p>
+            <figure class="project-figure">
+              <a href="./images/projects/llm-symbolic-exec.png" target="_blank" rel="noopener">
+                <img src="./images/projects/llm-symbolic-exec.png" alt="LLM-assisted symbolic execution workflow generating error-reachability preconditions for KLEE" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>LLM-assisted symbolic execution workflow using LLM-generated error-reachability preconditions to guide KLEE.</figcaption>
+            </figure>
+          </div>
+        </li>
+
+        <li>
+          <div class="project-meta">
+            <span class="project-cat cat-aisec">AI-driven Security</span>
+            <span class="project-cat cat-interp">Interpretable AI</span>
+            <span class="project-org">KAIST</span>
+          </div>
+          <div class="project-body">
+            <span class="project-title">Domain-Specific AI Security: Anti-Cheat (BotScreen) &amp; IT-OT Anomaly Detection (PI)</span>
+            <p class="project-desc">
+              Developed domain-specific AI security systems tailored to real-world operational
+              environments. Built <em>BotScreen</em>, a TEE-backed distributed client-side aimbot
+              detector for online games using unsupervised RNN aiming-angle anomaly detection, and
+              integrated explainable AI into real-time time-series anomaly detection for industrial
+              and IT-OT security environments to deliver transparent causal and correlation alerts.
+            </p>
+            <p class="project-funding">Supported by IITP / MSIT (00232710) · USENIX Security 2023 Distinguished Paper Award.</p>
+            <div class="pub-actions">
+              <a class="pub-btn pub-btn-paper" href="https://www.usenix.org/conference/usenixsecurity23/presentation/choi" target="_blank" rel="noopener">Paper (BotScreen)</a>
+            </div>
+            <figure class="project-figure">
+              <a href="./images/projects/botscreen-tee.png" target="_blank" rel="noopener">
+                <img src="./images/projects/botscreen-tee.png" alt="BotScreen distributed TEE-backed aimbot detection system using unsupervised RNN aiming-angle anomaly detection" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>BotScreen: TEE-backed distributed client-side aimbot detection using unsupervised RNN aiming-angle anomaly detection.</figcaption>
+            </figure>
+          </div>
+        </li>
+
+        <li>
+          <div class="project-meta">
+            <span class="project-cat cat-trustworthy">Trustworthy AI</span>
+            <span class="project-cat cat-aisec">AI-driven Security</span>
+            <span class="project-org">KAIST</span>
+          </div>
+          <div class="project-body">
+            <span class="project-title">Data Augmentation &amp; Valuation for Trustworthy AI (PI)</span>
+            <p class="project-desc">
+              Developed sample-level augmented data utility valuation methods for semi-supervised
+              learning under scarce training data regimes, improving training efficiency and accuracy
+              across malware detection and anomaly detection.
+            </p>
+            <figure class="project-figure">
+              <a href="./images/projects/data-aug-valuation.png" target="_blank" rel="noopener">
+                <img src="./images/projects/data-aug-valuation.png" alt="AI-based data augmentation and XAI-based sample valuation pipeline for cybersecurity datasets" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>AI-based data augmentation paired with XAI-based sample valuation to curate high-quality cybersecurity training data.</figcaption>
+            </figure>
+          </div>
+        </li>
+
+        <li>
+          <div class="project-meta">
+            <span class="project-cat cat-interp">Interpretable AI</span>
+            <span class="project-cat cat-trustworthy">Trustworthy AI</span>
+            <span class="project-org">KAIST</span>
+          </div>
+          <div class="project-body">
+            <span class="project-title">Explainable AI Guidebook for Financial Institutions (PI)</span>
+            <p class="project-desc">
+              Authored a comprehensive Explainable AI (XAI) guidebook for financial institutions
+              deploying AI in credit decision-making, wealth management, and customer-facing
+              services, establishing practical guidelines for transparent and accountable model
+              explanations.
+            </p>
+            <p class="project-funding">Supported by Financial Security Institute (FSI).</p>
+          </div>
+        </li>
+      </ul>
+
+      <h2 id="cmu" class="org-heading">
+        <span class="org-heading-main">
+          <span class="org-name">Carnegie Mellon University</span>
+          <span class="org-unit">CyLab</span>
+        </span>
+        <span class="org-period">2012 – 2019</span>
+      </h2>
+      <ul class="project-list">
+        <li>
+          <div class="project-meta">
+            <span class="project-cat cat-trustworthy">Trustworthy AI</span>
+            <span class="project-cat cat-interp">Interpretable AI</span>
+            <span class="project-org">CMU</span>
+          </div>
+          <div class="project-body">
+            <span class="project-title">Use Privacy, Proxy Non-Discrimination &amp; Probabilistic Program Verification</span>
+            <p class="project-desc">
+              Formalized <em>use privacy</em>, <em>proxy non-discrimination</em>, and
+              <em>use restriction</em> in machine-learned programs via causal program analysis and
+              probabilistic program properties, developing scalable white-box detection, verification,
+              and mitigation algorithms under Anupam Datta and Matt Fredrikson.
+            </p>
+            <div class="pub-actions">
+              <a class="pub-btn pub-btn-paper" href="https://dl.acm.org/doi/10.1145/3133956.3134097" target="_blank" rel="noopener">Paper</a>
+              <a class="pub-btn pub-btn-arxiv" href="https://arxiv.org/abs/1705.07807" target="_blank" rel="noopener">arXiv (Privacy)</a>
+              <a class="pub-btn pub-btn-arxiv" href="https://arxiv.org/abs/1707.08120" target="_blank" rel="noopener">arXiv (Fairness)</a>
+            </div>
+            <figure class="project-figure">
+              <a href="./images/projects/proxy-use.png" target="_blank" rel="noopener">
+                <img src="./images/projects/proxy-use.png" alt="Proxy use formalization illustrating indirect information use via subprogram association and causal influence" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>Formalizing indirect information use via (&epsilon;, &delta;)-proxy use: implicating subprograms associated with a protected attribute and causally influential on outputs.</figcaption>
+            </figure>
+          </div>
+        </li>
+      </ul>
+
+      <div class="site-footnote">
+        <span>&copy; Gihyuk Ko. <a href="./index.html">&larr; Back to Home</a></span>
+        <span class="site-updated">Last updated: <time id="last-updated">Dec 2026</time></span>
+      </div>
+    </section>
+  </div>
+
+  <div class="diagram-lightbox" id="diagram-lightbox" role="dialog" aria-modal="true" aria-label="Enlarged project diagram" hidden>
+    <div class="diagram-lightbox-frame">
+      <button type="button" class="diagram-lightbox-close" aria-label="Close enlarged diagram">&times;</button>
+      <img src="" alt="" />
+      <div class="diagram-lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var lightbox = document.getElementById('diagram-lightbox');
+      var lbImg = lightbox.querySelector('img');
+      var lbCaption = lightbox.querySelector('.diagram-lightbox-caption');
+      var lbClose = lightbox.querySelector('.diagram-lightbox-close');
+
+      function openLightbox(src, alt, caption) {
+        lbImg.src = src;
+        lbImg.alt = alt || '';
+        lbCaption.textContent = caption || '';
+        lightbox.hidden = false;
+        requestAnimationFrame(function () {
+          lightbox.classList.add('open');
+        });
+        lbClose.focus();
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        setTimeout(function () {
+          if (!lightbox.classList.contains('open')) {
+            lightbox.hidden = true;
+            lbImg.src = '';
+          }
+        }, 160);
+      }
+
+      document.querySelectorAll('.project-figure a').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+          e.preventDefault();
+          var figure = link.closest('.project-figure');
+          var img = link.querySelector('img');
+          var captionEl = figure ? figure.querySelector('figcaption') : null;
+          openLightbox(link.getAttribute('href'), img ? img.alt : '', captionEl ? captionEl.textContent : '');
+        });
+      });
+
+      lbClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+      });
+
+      var updatedEl = document.getElementById('last-updated');
+      var modDate = new Date(document.lastModified);
+      if (updatedEl && !isNaN(modDate.getTime())) {
+        updatedEl.textContent = modDate.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+      }
+    })();
+  </script>
+</body>
+</html>
